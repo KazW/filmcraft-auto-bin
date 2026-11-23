@@ -32,7 +32,7 @@ makepkg -si
 
 ## Automatic updates
 
-A GitHub Actions workflow checks daily for new FilmCraft releases and pushes
+A GitHub Actions workflow checks every 3 hours for new FilmCraft releases and pushes
 updates to the AUR automatically.
 
 ## License
